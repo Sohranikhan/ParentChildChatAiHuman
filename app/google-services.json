@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "888362946800",
+    "project_id": "full-chat-with-typing",
+    "storage_bucket": "full-chat-with-typing.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:888362946800:android:1c6cd3e97a82f4c0bff235",
+        "android_client_info": {
+          "package_name": "com.example.fullchatwithtyping"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAm2MzIw0vbFCHDKQIrGpYiMoWOjn2utS0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
